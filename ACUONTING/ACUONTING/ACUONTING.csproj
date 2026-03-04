@@ -1,0 +1,647 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\LijsDev.CrystalReportsRunner.13.0.20.x64.1.4.6\build\LijsDev.CrystalReportsRunner.13.0.20.x64.props" Condition="Exists('..\packages\LijsDev.CrystalReportsRunner.13.0.20.x64.1.4.6\build\LijsDev.CrystalReportsRunner.13.0.20.x64.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C411D90D-475C-47A1-8682-66C5D1C4B0FA}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ACUONTING</RootNamespace>
+    <AssemblyName>ACUONTING</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <PublishUrl>D:\Accounting Khalil\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>38</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>C40A1C1A685A75EDAFAC368C554F4BBA0BB7B05E</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>ACUONTING_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>IMG_٢٠٢٤١٢٢٤_١٦١٧٠٩.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AxShockwaveFlashObjects, Version=1.0.0.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="EPPlus.Core, Version=1.5.4.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.Core.1.5.4\lib\net46\EPPlus.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.6, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.6\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="LijsDev.CrystalReportsRunner.Core, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\LijsDev.CrystalReportsRunner.Core.1.4.6\lib\netstandard2.0\LijsDev.CrystalReportsRunner.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Registry, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Win32.Registry.5.0.0\lib\net461\Microsoft.Win32.Registry.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PipeMethodCalls, Version=4.0.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\PipeMethodCalls.4.0.1\lib\netstandard2.0\PipeMethodCalls.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Security.AccessControl, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.AccessControl.5.0.0\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Principal.Windows.5.0.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Accountclass.cs" />
+    <Compile Include="AccountSummarySearch.cs" />
+    <Compile Include="AddAmountManager.cs" />
+    <Compile Include="AddProductForm.cs" />
+    <Compile Include="Amb.cs" />
+    <Compile Include="BackgroundChanger.cs" />
+    <Compile Include="BILLClass.cs" />
+    <Compile Include="CombinedSearch.cs" />
+    <Compile Include="CON1.cs" />
+    <Compile Include="CrystalReport1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport2.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport3.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport3.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport4.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport4.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport5.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport5.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport61.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CrystalReport6.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataGridViewInitializer.cs" />
+    <Compile Include="DataRetrieverMQ.cs" />
+    <Compile Include="DeductAmountManager.cs" />
+    <Compile Include="DocumentStatusUpdater.cs" />
+    <Compile Include="EditProductForm.cs" />
+    <Compile Include="ExcelImporter.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GaidSearch.cs" />
+    <Compile Include="InvoiceSearch.cs" />
+    <Compile Include="Mbalanc.cs" />
+    <Compile Include="MbMuns.cs" />
+    <Compile Include="PrintHelper.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="reportforallaccountsbalince.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="reportforallaccountsbalince1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>reportforallaccountsbalince.rpt</DependentUpon>
+    </Compile>
+    <Compile Include="SAIDALIADataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SAIDALIADataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SAIDALIADataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SAIDALIADataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SAIDALIADataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SAIDALIADataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SAIDALIADataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SAIDALIADataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="SanadSearch.cs" />
+    <Compile Include="selInv.cs" />
+    <Compile Include="TransactionRetriever.cs" />
+    <Compile Include="TreeViewExample.cs" />
+    <Compile Include="VerticalPrintHelper.cs" />
+    <Compile Include="workday.cs" />
+    <Compile Include="ادارة الاصناف.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ادارة الاصناف.Designer.cs">
+      <DependentUpon>ادارة الاصناف.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ادارة المخزون.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ادارة المخزون.Designer.cs">
+      <DependentUpon>ادارة المخزون.cs</DependentUpon>
+    </Compile>
+    <Compile Include="استيراد وتصدير ملفات الاكسل.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="استيراد وتصدير ملفات الاكسل.Designer.cs">
+      <DependentUpon>استيراد وتصدير ملفات الاكسل.cs</DependentUpon>
+    </Compile>
+    <Compile Include="اضافة الفائت.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="اضافة الفائت.Designer.cs">
+      <DependentUpon>اضافة الفائت.cs</DependentUpon>
+    </Compile>
+    <Compile Include="اظافة الاصناف.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="اظافة الاصناف.Designer.cs">
+      <DependentUpon>اظافة الاصناف.cs</DependentUpon>
+    </Compile>
+    <Compile Include="الارصدة الافتتاحية.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="الارصدة الافتتاحية.Designer.cs">
+      <DependentUpon>الارصدة الافتتاحية.cs</DependentUpon>
+    </Compile>
+    <Compile Include="الحركه اليوميه.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="الحركه اليوميه.Designer.cs">
+      <DependentUpon>الحركه اليوميه.cs</DependentUpon>
+    </Compile>
+    <Compile Include="السندات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="السندات.Designer.cs">
+      <DependentUpon>السندات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="العملات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="العملات.Designer.cs">
+      <DependentUpon>العملات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="القيود المزدوجه1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="القيود المزدوجه1.Designer.cs">
+      <DependentUpon>القيود المزدوجه1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="القيود.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="القيود.Designer.cs" />
+    <Compile Include="المستخدمين.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="المستخدمين.Designer.cs">
+      <DependentUpon>المستخدمين.cs</DependentUpon>
+    </Compile>
+    <Compile Include="المستندات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="المستندات.Designer.cs">
+      <DependentUpon>المستندات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="الميزانيه العموميه.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="الميزانيه العموميه.Designer.cs">
+      <DependentUpon>الميزانيه العموميه.cs</DependentUpon>
+    </Compile>
+    <Compile Include="بيانات المركز.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="بيانات المركز.Designer.cs">
+      <DependentUpon>بيانات المركز.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ترحيل المستندات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ترحيل المستندات.Designer.cs">
+      <DependentUpon>ترحيل المستندات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تسجيل الدخول.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تسجيل الدخول.Designer.cs">
+      <DependentUpon>تسجيل الدخول.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تسوية المخزون.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تسوية المخزون.Designer.cs">
+      <DependentUpon>تسوية المخزون.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تعديل بيانات الاصناف.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تعديل بيانات الاصناف.Designer.cs">
+      <DependentUpon>تعديل بيانات الاصناف.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تغيير كلمه المرور.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تغيير كلمه المرور.Designer.cs">
+      <DependentUpon>تغيير كلمه المرور.cs</DependentUpon>
+    </Compile>
+    <Compile Include="تقارير الحسابات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تقارير الحسابات.Designer.cs" />
+    <Compile Include="تقارير المخزون.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="تقارير المخزون.Designer.cs">
+      <DependentUpon>تقارير المخزون.cs</DependentUpon>
+    </Compile>
+    <Compile Include="حركه الصندوق.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="حركه الصندوق.Designer.cs">
+      <DependentUpon>حركه الصندوق.cs</DependentUpon>
+    </Compile>
+    <Compile Include="دليل الحسابات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="دليل الحسابات.Designer.cs">
+      <DependentUpon>دليل الحسابات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="رصيد افتتاحي مخزني.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="رصيد افتتاحي مخزني.Designer.cs">
+      <DependentUpon>رصيد افتتاحي مخزني.cs</DependentUpon>
+    </Compile>
+    <Compile Include="طباعه الحركه اليوميه.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="طباعه الحركه اليوميه.Designer.cs">
+      <DependentUpon>طباعه الحركه اليوميه.cs</DependentUpon>
+    </Compile>
+    <Compile Include="طباعه كشف حساب.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="طباعه كشف حساب.Designer.cs">
+      <DependentUpon>طباعه كشف حساب.cs</DependentUpon>
+    </Compile>
+    <Compile Include="فاتورة عرض سعر.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="فاتورة عرض سعر.Designer.cs">
+      <DependentUpon>فاتورة عرض سعر.cs</DependentUpon>
+    </Compile>
+    <Compile Include="فاتورة مردود مشتريات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="فاتورة مردود مشتريات.Designer.cs">
+      <DependentUpon>فاتورة مردود مشتريات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="فواتير البيع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="فواتير البيع.Designer.cs">
+      <DependentUpon>فواتير البيع.cs</DependentUpon>
+    </Compile>
+    <Compile Include="فواتير المشتروات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="فواتير المشتروات.Designer.cs">
+      <DependentUpon>فواتير المشتروات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="قائمة المركز المالي.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="قائمة المركز المالي.Designer.cs">
+      <DependentUpon>قائمة المركز المالي.cs</DependentUpon>
+    </Compile>
+    <Compile Include="مردود المبيعات.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="مردود المبيعات.Designer.cs">
+      <DependentUpon>مردود المبيعات.cs</DependentUpon>
+    </Compile>
+    <Compile Include="مردود_بيع.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="مردود_بيع.designer.cs">
+      <DependentUpon>مردود_بيع.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="CrystalReport1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport2.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport3.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport4.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport4.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport5.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport5.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport6.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport61.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="reportforallaccountsbalince.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>reportforallaccountsbalince1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ادارة الاصناف.resx">
+      <DependentUpon>ادارة الاصناف.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ادارة المخزون.resx">
+      <DependentUpon>ادارة المخزون.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="استيراد وتصدير ملفات الاكسل.resx">
+      <DependentUpon>استيراد وتصدير ملفات الاكسل.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="اضافة الفائت.resx">
+      <DependentUpon>اضافة الفائت.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="اظافة الاصناف.resx">
+      <DependentUpon>اظافة الاصناف.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="الارصدة الافتتاحية.resx">
+      <DependentUpon>الارصدة الافتتاحية.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="الحركه اليوميه.resx">
+      <DependentUpon>الحركه اليوميه.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="السندات.resx">
+      <DependentUpon>السندات.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="العملات.resx">
+      <DependentUpon>العملات.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="القيود المزدوجه1.resx">
+      <DependentUpon>القيود المزدوجه1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="القيود.resx" />
+    <EmbeddedResource Include="المستخدمين.resx">
+      <DependentUpon>المستخدمين.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="المستندات.resx">
+      <DependentUpon>المستندات.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="الميزانيه العموميه.resx">
+      <DependentUpon>الميزانيه العموميه.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="بيانات المركز.resx">
+      <DependentUpon>بيانات المركز.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ترحيل المستندات.resx">
+      <DependentUpon>ترحيل المستندات.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تسجيل الدخول.resx">
+      <DependentUpon>تسجيل الدخول.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تسوية المخزون.resx">
+      <DependentUpon>تسوية المخزون.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تعديل بيانات الاصناف.resx">
+      <DependentUpon>تعديل بيانات الاصناف.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تغيير كلمه المرور.resx">
+      <DependentUpon>تغيير كلمه المرور.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="تقارير الحسابات.resx" />
+    <EmbeddedResource Include="تقارير المخزون.resx">
+      <DependentUpon>تقارير المخزون.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="حركه الصندوق.resx">
+      <DependentUpon>حركه الصندوق.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="دليل الحسابات.resx">
+      <DependentUpon>دليل الحسابات.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="رصيد افتتاحي مخزني.resx">
+      <DependentUpon>رصيد افتتاحي مخزني.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="طباعه الحركه اليوميه.resx">
+      <DependentUpon>طباعه الحركه اليوميه.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="طباعه كشف حساب.resx">
+      <DependentUpon>طباعه كشف حساب.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="فاتورة عرض سعر.resx">
+      <DependentUpon>فاتورة عرض سعر.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="فاتورة مردود مشتريات.resx">
+      <DependentUpon>فاتورة مردود مشتريات.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="فواتير البيع.resx">
+      <DependentUpon>فواتير البيع.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="فواتير المشتروات.resx">
+      <DependentUpon>فواتير المشتروات.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="قائمة المركز المالي.resx">
+      <DependentUpon>قائمة المركز المالي.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="مردود المبيعات.resx">
+      <DependentUpon>مردود المبيعات.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="مردود_بيع.resx">
+      <DependentUpon>مردود_بيع.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="..\.editorconfig">
+      <Link>.editorconfig</Link>
+    </None>
+    <None Include="AcountSyDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>AcountSyDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ACUONTING_TemporaryKey.pfx" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="SAIDALIADataSet.xsc">
+      <DependentUpon>SAIDALIADataSet.xsd</DependentUpon>
+    </None>
+    <None Include="SAIDALIADataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SAIDALIADataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SAIDALIADataSet.xss">
+      <DependentUpon>SAIDALIADataSet.xsd</DependentUpon>
+    </None>
+    <None Include="SAIDALIADataSet1.xsc">
+      <DependentUpon>SAIDALIADataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="SAIDALIADataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SAIDALIADataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SAIDALIADataSet1.xss">
+      <DependentUpon>SAIDALIADataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="SAIDALIADataSet2.xsc">
+      <DependentUpon>SAIDALIADataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="SAIDALIADataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SAIDALIADataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SAIDALIADataSet2.xss">
+      <DependentUpon>SAIDALIADataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="SAIDALIADataSet3.xsc">
+      <DependentUpon>SAIDALIADataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="SAIDALIADataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SAIDALIADataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="SAIDALIADataSet3.xss">
+      <DependentUpon>SAIDALIADataSet3.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="IMG_٢٠٢٤١٢٢٤_١٦١٧٠٩.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\LijsDev.CrystalReportsRunner.13.0.20.x64.1.4.6\build\LijsDev.CrystalReportsRunner.13.0.20.x64.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\LijsDev.CrystalReportsRunner.13.0.20.x64.1.4.6\build\LijsDev.CrystalReportsRunner.13.0.20.x64.props'))" />
+  </Target>
+</Project>

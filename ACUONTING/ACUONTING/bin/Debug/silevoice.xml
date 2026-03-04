@@ -1,0 +1,41 @@
+<?xml version="1.0" standalone="yes"?>
+<xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Table1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="اسم_x0020_الصنف" type="xs:string" minOccurs="0" />
+              <xs:element name="الوحده" type="xs:string" minOccurs="0" />
+              <xs:element name="الكميه" type="xs:decimal" minOccurs="0" />
+              <xs:element name="سعر_x0020_الوحده" type="xs:decimal" minOccurs="0" />
+              <xs:element name="الاجمالي" type="xs:decimal" minOccurs="0" />
+              <xs:element name="رقم_x0020_الفاتوره" type="xs:string" minOccurs="0" />
+              <xs:element name="اسم_x0020_العميل" type="xs:string" minOccurs="0" />
+              <xs:element name="العمله" type="xs:string" minOccurs="0" />
+              <xs:element name="نوع_x0020_الفاتوره" type="xs:string" minOccurs="0" />
+              <xs:element name="نوع_x0020_الدفع" type="xs:string" minOccurs="0" />
+              <xs:element name="اجمالي_x0020_المبلغ" type="xs:decimal" minOccurs="0" />
+              <xs:element name="مبلغ_x0020_الخصم" type="xs:decimal" minOccurs="0" />
+              <xs:element name="المبلغ_x0020_المطلوب" type="xs:decimal" minOccurs="0" />
+              <xs:element name="مستخدم_x0020_النظام" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Table2">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="اسم_x0020_الشركة" type="xs:string" minOccurs="0" />
+              <xs:element name="الوصف_x0020_العربي" type="xs:string" minOccurs="0" />
+              <xs:element name="الوصف_x0020_الإنجليزي" type="xs:string" minOccurs="0" />
+              <xs:element name="الهاتف" type="xs:string" minOccurs="0" />
+              <xs:element name="الفاكس" type="xs:string" minOccurs="0" />
+              <xs:element name="الصورة" type="xs:base64Binary" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

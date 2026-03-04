@@ -1,0 +1,1048 @@
+D:\IUTT\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\IUTT\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\IUTT\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\IUTT\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_مردود_مبيعات.resources
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_شراء.resources
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\IUTT\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_شراء.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_مردود_مبيعات.resources
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_شراء.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_مردود_مبيعات.resources
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_الحسابات.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Users\القمة\Desktop\نسخه من النظام 4\مجلد جديد\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_الحسابات.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\برامج الابتوب\نسخه 20-12 من النظام\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه من النظام 12-24\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه 2025-1-3\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الميزانيه_العموميه.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الميزانيه_العموميه.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ترحيل_المستندات.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.حركه_الصندوق.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه2025-1-4\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الميزانيه_العموميه.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ترحيل_المستندات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.حركه_الصندوق.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Users\القمة\Desktop\نسخه 2025-1-10\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تغيير_كلمه_المرور.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الميزانيه_العموميه.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ترحيل_المستندات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تغيير_كلمه_المرور.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.حركه_الصندوق.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه من النظام 20-1\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\AxShockwaveFlashObjects.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.Shared.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\ShockwaveFlashObjects.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\stdole.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الميزانيه_العموميه.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ترحيل_المستندات.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تغيير_كلمه_المرور.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_الحسابات.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.حركه_الصندوق.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.طباعه_الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.طباعه_كشف_حساب.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CommandLine.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.CrystalReports.Engine.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.ReportSource.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.Shared.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.Windows.Forms.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.pdb
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.xml
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.exe
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.exe.config
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.pdb
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.pdb
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.xml
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.xml
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\Microsoft.Win32.Registry.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\Newtonsoft.Json.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\NLog.config
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\NLog.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\PipeMethodCalls.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\System.Security.AccessControl.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\System.Security.Principal.Windows.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\Microsoft.Win32.Registry.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\Newtonsoft.Json.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\PipeMethodCalls.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\System.Security.AccessControl.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\System.Security.Principal.Windows.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\System.Memory.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\System.Numerics.Vectors.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\System.Buffers.dll
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.pdb
+D:\Users\القمة\Desktop\عمل الكريستال\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.xml
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CommandLine.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.CrystalReports.Engine.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.ReportSource.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.Shared.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.Windows.Forms.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.pdb
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.xml
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.exe
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.exe.config
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.pdb
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.pdb
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.xml
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.xml
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\Microsoft.Win32.Registry.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\Newtonsoft.Json.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\NLog.config
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\NLog.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\PipeMethodCalls.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\System.Security.AccessControl.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\System.Security.Principal.Windows.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\AxShockwaveFlashObjects.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.Shared.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\Microsoft.Win32.Registry.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\Newtonsoft.Json.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\PipeMethodCalls.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\System.Security.AccessControl.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\System.Security.Principal.Windows.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\ShockwaveFlashObjects.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\System.Memory.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\stdole.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\System.Numerics.Vectors.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\System.Buffers.dll
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.pdb
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.xml
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الميزانيه_العموميه.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ترحيل_المستندات.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تغيير_كلمه_المرور.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.حركه_الصندوق.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.طباعه_الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.طباعه_كشف_حساب.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\نسخه2025-2-22\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CommandLine.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.CrystalReports.Engine.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.ReportSource.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.Shared.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.Windows.Forms.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.pdb
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.xml
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.exe
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.exe.config
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.pdb
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.pdb
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.xml
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.xml
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\Microsoft.Win32.Registry.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\Newtonsoft.Json.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\NLog.config
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\NLog.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\PipeMethodCalls.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\System.Security.AccessControl.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\System.Security.Principal.Windows.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\AxShockwaveFlashObjects.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.Shared.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\Microsoft.Win32.Registry.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\Newtonsoft.Json.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\PipeMethodCalls.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\System.Security.AccessControl.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\System.Security.Principal.Windows.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\ShockwaveFlashObjects.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\System.Memory.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\stdole.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\System.Numerics.Vectors.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\System.Buffers.dll
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.pdb
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.xml
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الميزانيه_العموميه.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ترحيل_المستندات.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تغيير_كلمه_المرور.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_الحسابات.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.حركه_الصندوق.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.طباعه_الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.طباعه_كشف_حساب.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.قائمة_المركز_المالي.resources
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Users\القمة\Desktop\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اضافة_الفائت.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CommandLine.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.CrystalReports.Engine.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.ReportSource.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.Shared.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.Windows.Forms.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.pdb
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.xml
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.exe
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.exe.config
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.pdb
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.pdb
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.xml
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.xml
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\Microsoft.Win32.Registry.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\Newtonsoft.Json.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\NLog.config
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\NLog.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\PipeMethodCalls.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\System.Security.AccessControl.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\System.Security.Principal.Windows.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\AxShockwaveFlashObjects.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.Shared.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\Microsoft.Win32.Registry.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\Newtonsoft.Json.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\PipeMethodCalls.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\System.Security.AccessControl.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\System.Security.Principal.Windows.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\ShockwaveFlashObjects.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\System.Memory.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\stdole.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\System.Numerics.Vectors.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\System.Buffers.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.pdb
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.xml
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اضافة_الفائت.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الميزانيه_العموميه.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ترحيل_المستندات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تغيير_كلمه_المرور.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.حركه_الصندوق.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.طباعه_الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.طباعه_كشف_حساب.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.قائمة_المركز_المالي.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Users\القمة\Desktop\الانظمه\Main System\the program coding c#\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير الحسابات.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CommandLine.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.CrystalReports.Engine.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.ReportSource.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.Shared.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.Windows.Forms.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.pdb
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.xml
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.exe
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.exe.config
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.pdb
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.pdb
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.xml
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.xml
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\Microsoft.Win32.Registry.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\Newtonsoft.Json.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\NLog.config
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\NLog.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\PipeMethodCalls.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\System.Security.AccessControl.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\System.Security.Principal.Windows.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\AxShockwaveFlashObjects.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.Shared.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\Microsoft.Win32.Registry.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\Newtonsoft.Json.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\PipeMethodCalls.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\System.Security.AccessControl.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\System.Security.Principal.Windows.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\ShockwaveFlashObjects.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\System.Memory.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\stdole.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\System.Numerics.Vectors.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\System.Buffers.dll
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.pdb
+D:\Accounting Khalil\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.xml
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اضافة_الفائت.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الميزانيه_العموميه.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ترحيل_المستندات.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تغيير_كلمه_المرور.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير الحسابات.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.حركه_الصندوق.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.طباعه_الحركه_اليوميه.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.طباعه_كشف_حساب.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.قائمة_المركز_المالي.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CoreCompileInputs.cache
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Accounting Khalil\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_بيع.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CommandLine.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.CrystalReports.Engine.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.ReportSource.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.Shared.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\CrystalDecisions.Windows.Forms.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.pdb
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Core.xml
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.exe
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.exe.config
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.pdb
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.pdb
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.Shell.xml
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\LijsDev.CrystalReportsRunner.xml
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\Microsoft.Win32.Registry.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\Newtonsoft.Json.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\NLog.config
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\NLog.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\PipeMethodCalls.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\System.Security.AccessControl.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalReportsRunner.13.0.20.x64\System.Security.Principal.Windows.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.config
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\AxShockwaveFlashObjects.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.Shared.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\Guna.UI2.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\Microsoft.Win32.Registry.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\Newtonsoft.Json.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\PipeMethodCalls.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\System.Security.AccessControl.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\System.Security.Principal.Windows.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\ShockwaveFlashObjects.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\System.Memory.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\stdole.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\System.Numerics.Vectors.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\System.Buffers.dll
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\EPPlus.Core.xml
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.pdb
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\bin\Debug\LijsDev.CrystalReportsRunner.Core.xml
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Form1.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.Properties.Resources.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_الاصناف.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ادارة_المخزون.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.استيراد_وتصدير_ملفات_الاكسل.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اضافة_الفائت.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.اظافة_الاصناف.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الارصدة_الافتتاحية.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.السندات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.العملات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود_المزدوجه1.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.القيود.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستخدمين.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.المستندات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.الميزانيه_العموميه.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.بيانات_المركز.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.ترحيل_المستندات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسجيل_الدخول.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تسوية_المخزون.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تعديل_بيانات_الاصناف.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تغيير_كلمه_المرور.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير الحسابات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.تقارير_المخزون.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.حركه_الصندوق.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.دليل_الحسابات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.رصيد_افتتاحي_مخزني.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.طباعه_الحركه_اليوميه.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.طباعه_كشف_حساب.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_عرض_سعر.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فاتورة_مردود_مشتريات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_البيع.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.فواتير_المشتروات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.قائمة_المركز_المالي.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_المبيعات.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.مردود_بيع.resources
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.GenerateResource.cache
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe.manifest
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.application
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csproj.CopyComplete
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.exe
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.pdb
+D:\Users\القمة\Desktop\الانظمه\Main System\ACUONTING\ACUONTING\obj\Debug\ACUONTING.csprojAssemblyReference.cache
